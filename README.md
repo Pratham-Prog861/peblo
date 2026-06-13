@@ -163,15 +163,9 @@ Lottie network requests can fail in poor connectivity environments or offline em
    ```bash
    flutter test
    ```
-   
+
 4. Run the application:
 
    ```bash
    flutter run
    ```
-
----
-
-## AI Usage Disclosure
-
-This application was engineered with the assistance of **Antigravity**, a Google DeepMind agentic AI coding assistant. The architecture, custom painting calculations, and state integration routines were planned, implemented, and verified programmatically.
